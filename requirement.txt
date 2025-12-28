@@ -1,0 +1,7 @@
+requests
+python-dotenv
+newsapi-python
+langchain-openai
+langchain-core
+langgraph
+streamlit
